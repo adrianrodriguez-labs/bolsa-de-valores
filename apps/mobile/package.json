@@ -1,0 +1,9 @@
+{
+  "name": "@bolsabo/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'TODO: correr npx create-expo-app@latest apps/mobile --template blank-typescript primero'",
+    "placeholder": "echo 'Mobile app aun no inicializada. Ver apps/mobile/README.md'"
+  }
+}
